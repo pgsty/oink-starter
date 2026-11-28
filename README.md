@@ -14,7 +14,7 @@ cd YOUR-REPOSITORY
 hugo server
 ```
 
-Open <http://localhost:1313/>. The first run downloads the pinned OINK Hugo Module (`v1.6.0`). You only need Git, Go 1.27.4 or newer, and Hugo 0.169.0 or newer (any edition) — no Sass compiler, Node.js, or npm installation is required.
+Open <http://localhost:1313/>. The first run downloads the pinned OINK Hugo Module (`v1.7.0`). You only need Git, Go 1.27.4 or newer, and Hugo 0.169.0 or newer (any edition) — no Sass compiler, Node.js, or npm installation is required.
 
 Cloning this original template is also exactly three commands:
 
@@ -80,7 +80,7 @@ hugo --cleanDestinationDir --gc --minify --environment production \
   --printPathWarnings
 ```
 
-Generated `public/`, `resources/`, and caches are ignored by Git. OINK 1.6.0 uses plain CSS with no Sass compiler; keep warnings visible for review, and do not enable `--panicOnWarning` or `HUGO_PANICONWARNING`.
+Generated `public/`, `resources/`, and caches are ignored by Git. OINK 1.7.0 uses plain CSS with no Sass compiler; keep warnings visible for review, and do not enable `--panicOnWarning` or `HUGO_PANICONWARNING`.
 
 ## GitHub Pages
 

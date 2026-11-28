@@ -8,7 +8,7 @@ sidebar_root_link_self: true
 menus:
   main:
     identifier: docs
-    weight: 20
+    weight: 10
 cascade:
   type: docs
   footer_style: slim

@@ -11,7 +11,7 @@ outputs: [HTML, print, markdown]
 menus:
   main:
     identifier: book
-    weight: 30
+    weight: 20
 cascade:
   type: book
   footer_style: slim

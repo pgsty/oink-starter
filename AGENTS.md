@@ -2,7 +2,7 @@
 
 ## OINK build baseline
 
-As of 2026-11-24, this site uses OINK v1.6.0, Go 1.27.4, and Hugo 0.169.0+ (any edition; plain CSS, no Sass compiler).
+As of 2026-11-28, this site uses OINK v1.7.0, Go 1.27.4, and Hugo 0.169.0+ (any edition; plain CSS, no Sass compiler).
 Keep CI and local builds on this baseline. Do not enable `--panicOnWarning`
 or `HUGO_PANICONWARNING`; keep warnings visible and review them. No Sass
 compiler or Node.js installation is required.
